@@ -1,0 +1,1 @@
+Canadian Immigration RAG Assistant is a full-stack AI demo that answers questions about Canadian immigration documents using retrieval-augmented generation. It combines a FastAPI backend, React frontend, PDF ingestion, BM25 search, source citations, and optional LLM generation through OpenAI or local Ollama models.
